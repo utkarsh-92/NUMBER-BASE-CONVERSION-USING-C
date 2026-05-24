@@ -1,0 +1,5 @@
+input_number,source_base,target_base,result
+ff,16,2,11111111
+0011,2,10,3
+020200,10,16,4EE8
+222,10,16,DE
